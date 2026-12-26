@@ -1,190 +1,403 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A Pulso · Carnicería en Bernal</title>
-<meta name="description" content="Carnicería A Pulso en Bernal: 19 cortes vacunos a $15.500 el kilo, cerdo, pollo y packs. Armá tu pedido y mandalo por WhatsApp.">
-<meta property="og:title" content="A Pulso · Carnicería · $15.500 el kilo">
-<meta property="og:image" content="hero.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A Pulso | Carnicería en Bernal · Pedidos por WhatsApp</title>
+<meta name="description" content="Elegí entre 19 cortes vacunos a $15.500 el kilo, cerdo, pollo y packs. Pedí por WhatsApp, retirá en Avellaneda 427, Bernal, o consultá por envío hasta 2 km.">
+<meta name="theme-color" content="#faf8f3">
+<link rel="canonical" href="https://apulso.pages.dev/">
+<meta property="og:title" content="A Pulso · Carnicería en Bernal">
+<meta property="og:description" content="Mirá los precios y armá tu pedido por WhatsApp. Avellaneda 427, Bernal.">
+<meta property="og:image" content="https://apulso.pages.dev/hero.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://apulso.pages.dev/">
+<meta property="og:locale" content="es_AR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Crect width='56' height='56' rx='10' fill='%23aa201d'/%3E%3Ctext x='28' y='38' text-anchor='middle' fill='white' font-family='sans-serif' font-size='28' font-weight='bold'%3EAP%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-:root{--red:#8e1b1b;--red2:#a82424;--ink:#1d1d1f;--mut:#6b6b6b;--bg:#faf6f3;--card:#fff;--line:#eadfd9;--wa:#1f9d3a;--pink:#fbeceb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:15px}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.serif{font-family:Alegreya,Georgia,serif}
-/* header */
-header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
-.hwrap{max-width:1380px;margin:auto;display:flex;align-items:center;gap:24px;padding:10px 20px}
-.logo{display:flex;align-items:center;gap:10px;font-family:Alegreya,serif;font-weight:800;font-size:24px;white-space:nowrap}
-.logo svg{width:42px;height:42px}
-.logo small{display:block;height:3px;background:var(--red);border-radius:3px;margin-top:2px;width:80%}
-nav{display:flex;gap:6px;margin:auto}
-nav a{padding:7px 16px;border-radius:9px;font-weight:500}
-nav a.on,nav a:hover{background:var(--red);color:#fff}
-.hright{display:flex;align-items:center;gap:14px;font-weight:600;color:var(--red)}
-.pill{border:1.5px solid var(--red);border-radius:999px;padding:6px 14px;display:flex;gap:6px;align-items:center}
-.status{font-size:12px;padding:3px 9px;border-radius:999px;font-weight:600}
-.status.open{background:#e3f5e7;color:#1b7a31}.status.closed{background:#f3e3e3;color:var(--red)}
-/* layout */
-.page{max-width:1380px;margin:auto;padding:16px 20px 40px;display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}
-.hero{position:relative;border-radius:14px;overflow:hidden;min-height:260px;display:flex;align-items:center;color:#fff}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,8,8,.85) 0%,rgba(20,8,8,.55) 45%,rgba(0,0,0,0) 75%)}
-.hin{position:relative;z-index:2;padding:30px 34px}
-.price{display:inline-block;background:var(--red);padding:2px 18px 6px;border-radius:6px;font-size:54px;line-height:1.05;transform:rotate(-1deg)}
-.hin p{font-size:20px;margin:12px 0 18px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.bwa{background:var(--wa);color:#fff;border-radius:10px;padding:12px 20px;font-weight:700;display:inline-flex;gap:8px;align-items:center}
-.bout{border:2px solid #fff;border-radius:10px;padding:10px 22px;font-weight:700}
-.hin .fine{font-size:13px;margin-top:14px;opacity:.9}
-.feats{display:flex;justify-content:space-around;background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:-6px;padding:12px;font-weight:500;flex-wrap:wrap;gap:8px}
-.feats span{display:flex;gap:8px;align-items:center}.feats svg{color:var(--red)}
-h2{font-family:Alegreya,serif;font-size:30px;margin:26px 0 10px}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font-weight:600}
-.tab.on{background:var(--red);border-color:var(--red);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
-.prod{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.prod img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.pb{padding:9px 10px 10px;display:flex;flex-direction:column;gap:4px;flex:1}
-.pb b{font-size:15px}
-.pp{color:var(--red);font-weight:700}.pp small{color:var(--mut);font-weight:400}
-.tag{align-self:flex-start;background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:5px;padding:2px 7px}
-.ctl{display:flex;gap:6px;margin-top:auto;padding-top:6px}
-.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;flex:1;justify-content:space-between}
-.step button{width:28px;height:30px;font-size:17px}
-.step span{font-size:13px;white-space:nowrap}
-.add{background:var(--red);color:#fff;border-radius:8px;width:38px;display:grid;place-items:center}
-.add.ok{background:var(--wa)}
-.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.pack{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;align-items:center}
-.pack img{width:96px;height:72px;object-fit:cover;border-radius:8px}
-.pack .info{flex:1}.pack .pr{text-align:right}
-.pack .pr b{display:block;color:var(--red);font-size:20px}
-.pack .pr button{border:1.5px solid var(--red);color:var(--red);border-radius:8px;padding:5px 14px;font-weight:600;margin-top:4px}
-.pack .pr button.ok{background:var(--wa);border-color:var(--wa);color:#fff}
-.mut{color:var(--mut);font-size:13px}
-.steps{display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:14px;background:var(--pink);border-radius:14px;padding:18px 22px;margin-top:26px;align-items:center}
-.steps h3{font-family:Alegreya,serif;color:var(--red);font-size:26px;margin:0;line-height:1.1}
-.st{display:flex;gap:10px;align-items:flex-start}
-.st i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700}
-.st b{display:block}.st span{font-size:13px;color:var(--mut)}
-.flyer{margin-top:26px;text-align:center}.flyer img{max-width:420px;width:100%;border-radius:12px;border:1px solid var(--line)}
-/* side */
-aside{position:sticky;top:76px;display:flex;flex-direction:column;gap:16px}
-.cart{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.07);border:1px solid var(--line)}
-.ch{background:var(--red);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-family:Alegreya,serif;font-size:22px;font-weight:800}
-.ch em{font-style:normal;background:#fff;color:var(--red);border-radius:999px;font-family:Inter;font-size:13px;width:26px;height:26px;display:grid;place-items:center}
-.items{max-height:340px;overflow:auto;padding:4px 16px}
-.it{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
-.it img{width:56px;height:44px;object-fit:cover;border-radius:6px}
-.it .m{flex:1}.it .m b{display:block;font-size:14px}
-.it .r{text-align:right;font-weight:700;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
-.it .step{flex:none;width:110px;margin-top:6px}
-.empty{padding:22px 4px;color:var(--mut);text-align:center}
-.tot{padding:12px 16px}
-.tot div{display:flex;justify-content:space-between;padding:4px 0}
-.tot .big{background:var(--pink);border-radius:8px;padding:9px 10px;font-weight:800;font-size:18px;margin-top:6px}
-.tot .big span:last-child{color:var(--red)}
-.send{display:flex;justify-content:center;gap:8px;margin:4px 16px 16px;background:var(--wa);color:#fff;border-radius:10px;padding:13px;font-weight:700}
-.send[aria-disabled=true]{opacity:.5;pointer-events:none}
-.info{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
-.info p{display:flex;gap:10px;margin:0 0 10px;align-items:center}.info svg{color:var(--red);flex:none}
-.map{border-radius:10px;overflow:hidden;border:1px solid var(--line);height:170px;position:relative}
-.map iframe{width:100%;height:100%;border:0}
-.map a{position:absolute;right:10px;bottom:10px;background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:999px;padding:5px 14px;font-weight:600;font-size:13px}
-footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 20px 90px}
-.mbar{display:none}
-@media (max-width:1050px){
- .page{grid-template-columns:1fr}
- aside{position:static}
- nav{display:none}
- .steps{grid-template-columns:1fr}
+:root{--red:#ae231d;--ink:#261d19;--muted:#6a5f57;--paper:#faf8f3;--line:#e4ded5;--green:#116743;--display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;--head:78px;--gap:clamp(18px,5vw,84px)}
+*{box-sizing:border-box}
+body{margin:0;font:normal 15px/1.5 Inter,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+html{scroll-padding-top:calc(var(--head) + 14px)}
+body:has(.mobileCart:not([hidden])){scroll-padding-bottom:85px}
+h1,h2,h3,p{margin:0}
+h1,h2,.brand strong,.price{font:800 1em/1 var(--display);text-transform:uppercase}
+h2{font-size:clamp(36px,3.5vw,48px);letter-spacing:-.02em}
+button,a,input,textarea{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,a{cursor:pointer;text-decoration:none}
+button{border:0;padding:0;background:transparent}
+a,button{transition:background-color .15s,color .15s,border-color .15s}
+:focus-visible{outline:3px solid #1976ba;outline-offset:3px}
+img,svg{display:block}
+svg{width:21px;height:21px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+[hidden]{display:none!important}
+.wrap{width:min(1240px,100% - 2 * var(--gap));margin:auto}
+.row,.btn,.brand,.tab,.step{display:flex;align-items:center;gap:9px}
+.btn,.tab{justify-content:center;font-size:14px;font-weight:700;white-space:nowrap}
+.btn{padding:0 20px;height:46px;border-radius:9px}
+.red{background:var(--red);color:white}
+.red:hover,.add:hover{background:#8e1612;color:white}
+header{position:sticky;top:0;z-index:10;background:var(--paper);box-shadow:0 1px 0 #29130912}
+header .wrap{height:var(--head);justify-content:space-between}
+.brand{color:var(--red);gap:8px}
+.brand svg{width:62px;height:54px;stroke:none;fill:currentColor}
+.brand strong{display:block;font-size:36px;line-height:.98;letter-spacing:-.035em;white-space:nowrap}
+.brand span{display:block;font-weight:700;font-size:10px;letter-spacing:.205em;text-align:center;margin-top:4px}
+nav.row{gap:clamp(20px,2.7vw,42px);font-size:14px;font-weight:600}
+nav a{padding:12px 0}
+nav a:hover,.contact a:hover,.share:hover{color:var(--red);text-decoration:underline;text-underline-offset:5px}
+.actions{gap:24px}
+.whatsapp{color:var(--green);font-size:14px;font-weight:700}
+.whatsapp svg{width:24px;height:24px}
+.cartBtn{padding:0 15px}
+.count{color:var(--red);background:var(--paper);font-size:12px;min-width:21px;padding:0 4px;line-height:21px;border-radius:20px}
+.hero{isolation:isolate;position:relative;overflow:hidden;color:#fffaf0;background:#21130d}
+.hero img,.hero:after{position:absolute;inset:0;height:100%;width:100%;z-index:-1}
+.hero img{object-fit:cover;object-position:50% 61%}
+.hero:after{content:"";background:linear-gradient(90deg,#160c08f7,#1d100be8 20%,#1b0c0888 42%,transparent 67%),linear-gradient(0deg,#17090059,transparent 45%,#180b0638)}
+.hero .wrap{position:relative;padding-block:clamp(38px,3.6vw,58px)}
+.eyebrow{font-size:13px;line-height:1.35;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.hero .eyebrow{color:#ffebc7}
+.hero .eyebrow svg{width:18px;height:18px}
+h1{margin:17px 0 10px;font-size:clamp(44px,5.15vw,74px);letter-spacing:-.022em;line-height:.98}
+.price{display:flex;align-items:baseline;gap:.13em;font-size:1.52em;letter-spacing:-.035em;color:#ffdf9e}
+.price small{font-size:.39em;letter-spacing:-.01em}
+.fine{color:#f7ede3;font-size:14px}
+.ctas{margin-top:25px;gap:14px}
+.ctas .btn{height:49px;font-size:15px;padding:0 23px}
+.ctas .red{background:#c22820}
+.ctas .red:hover{background:#a62017}
+.outline{border:1px solid #ffffffa1;background:#190f092e}
+.outline:hover{background:#ffffff21}
+.stamp{position:absolute;width:124px;height:124px;top:35px;right:0;transform:rotate(12deg);color:#fff3d8;filter:drop-shadow(0 1px 4px #33160666);stroke-width:1.4}
+.stamp text{fill:currentColor;stroke:none;text-anchor:middle;font:700 13px Inter,Arial,sans-serif;letter-spacing:2px}
+.services{background:#f2ede3;border-bottom:1px solid var(--line)}
+.services .wrap{display:grid;grid-template-columns:repeat(3,1fr);padding:18px 0}
+.services .row{justify-content:center;font-size:14px;font-weight:600;gap:12px;min-height:28px;text-align:center}
+.services .row+.row{border-left:1px solid #d7cdbf}
+.services svg{color:var(--red);width:25px;height:25px}
+.services a:hover{text-decoration:underline}
+#cortes{padding:38px 0 52px;scroll-margin-top:-12px}
+.top{justify-content:space-between;gap:18px}
+.search{width:min(360px,40%);height:46px;background:white;border:1px solid #dcd6cb;padding:0 14px;border-radius:10px;color:var(--muted)}
+.search:focus-within{border-color:var(--red);box-shadow:0 0 0 2px #ae231d1a}
+.search input{background:none;color:var(--ink);padding:0;min-width:0;width:100%;height:100%;border:0;outline:0;font-size:15px}
+.tabs{gap:10px;margin:22px 0 24px;flex-wrap:wrap}
+.tab{padding:0 19px;background:#fffefa;border:1px solid #dfd8cd;border-radius:24px;font-weight:600;min-height:42px}
+.tab svg{width:20px;height:20px}
+.tab:hover{border-color:var(--red)}
+.tab[aria-pressed=true]{background:var(--red);border-color:var(--red);color:white}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:15px;background:white;overflow:hidden;box-shadow:0 3px 7px #39200805}
+.photo{isolation:isolate;position:relative;width:100%;aspect-ratio:1.55;background:#faf8f4;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.photo img.fit{object-fit:contain;transform:scale(1.15)}
+.badge{position:absolute;top:12px;left:12px;background:var(--red);color:white;font-size:12px;padding:4px 10px;border-radius:6px;font-weight:700}
+.body{display:flex;flex-direction:column;flex:1;align-items:start;padding:16px 18px 18px}
+h3{font-size:19px;line-height:1.3;letter-spacing:-.03em;margin-bottom:6px}
+.cost{font-size:20px;color:var(--red);font-weight:700;letter-spacing:-.03em;margin-top:auto}
+.cost small,.hint,.legal{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+.hint{margin-bottom:8px}
+.controls{width:100%;margin-top:13px}
+.add,.step{background:#fff8f5;border:1px solid #ebcbc4;border-radius:8px;height:44px;font-size:14px;font-weight:700;color:var(--red);width:100%}
+.step{justify-content:space-between;gap:0;text-align:center}
+.step button,.icon{display:grid;place-items:center;width:42px;height:42px;border-radius:8px}
+.step button:hover,.icon:hover{background:#83171010}
+.step svg,.add svg{width:18px;height:18px;stroke-width:2.2}
+.legal{margin-top:23px}
+#emptySearch{text-align:center;padding:35px 0}
+#emptySearch button{margin:18px auto}
+#local{padding:48px 0;background:#f1ebe1;scroll-margin-top:-15px}
+.location{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.contact{display:grid;gap:18px;font-size:15px}
+.contact h2{margin-bottom:5px}
+.contact .row{align-items:start;gap:14px}
+.contact svg{color:var(--red)}
+.map{position:relative;min-height:240px}
+.map iframe{height:100%;width:100%;position:absolute;inset:0;border:0;border-radius:15px}
+.map a{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);box-shadow:0 4px 12px #24140838}
+footer{padding:24px 0;color:white;background:#271a16}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+footer .brand{color:#fff8ee}
+footer a:hover,footer .share:hover{color:#ffdf9e}
+.mobileCart{display:none}
+/* Pedido */
+body:has(dialog[open]){overflow:hidden}
+dialog{margin:0 0 0 auto;width:min(450px,100%);height:100%;max-width:100%;max-height:100%;padding:0;border:0;background:var(--paper);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#170b0973}
+.drawerTop,.checkout{background:white;flex-shrink:0;padding:18px 22px}
+.drawerTop{border-bottom:1px solid var(--line)}
+.drawerTop h2{font-size:34px}
+.contents{overflow:auto;overscroll-behavior:contain;padding:0 22px 22px;flex:1}
+.line{padding:18px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.line .item{align-items:flex-start;gap:14px}
+.line .step{width:142px;margin-top:8px}
+.line .details{flex:1}
+.line .end{text-align:right;font-size:14px}
+.line .icon{margin:4px -8px 0 auto;color:var(--muted)}
+.deal{display:block;color:var(--green);font-weight:600;font-size:13px;text-align:left;padding-top:12px;text-decoration:underline;text-underline-offset:3px}
+.delivery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.delivery button{border:1px solid var(--line);padding:0 6px;background:#fff}
+.delivery [aria-pressed=true]{border-color:var(--red);color:var(--red);background:#fff5f1}
+.contents h3,.contents label{display:block;font-size:16px;letter-spacing:0;font-weight:700;margin:22px 0 10px}
+.contents label span{font-weight:400;color:var(--muted);font-size:13px}
+textarea{display:block;width:100%;font-size:16px;border-radius:8px;border:1px solid var(--line);resize:vertical;padding:12px}
+.checkout{border-top:1px solid var(--line);padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+.checkout strong{font-size:22px}
+.checkout .btn{background:var(--green);color:white;margin-top:14px;font-size:15px}
+.checkout .btn:hover{background:#0b5133}
+#blank{padding-block:50px;text-align:center}
+#blank svg{width:54px;height:54px;margin:auto;color:var(--red)}
+#blank .btn{margin:24px auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:1500px){
+ .hero img{width:min(100%,1750px);margin:auto;mask-image:linear-gradient(to right,transparent,#000 18% 89%,transparent)}
 }
-@media (max-width:640px){
- .hwrap{gap:10px;padding:8px 12px}.logo{font-size:19px}.logo svg{width:34px;height:34px}
- .hright .loc,.hright .ig{display:none}.pill{padding:5px 10px;font-size:13px}
- .page{padding:10px 12px 30px}
- .price{font-size:40px}.hin{padding:22px 18px}.hin p{font-size:16px}
- .grid{grid-template-columns:repeat(2,1fr)}
- .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:40;background:var(--wa);color:#fff;border-radius:12px;padding:13px 16px;justify-content:space-between;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media(max-width:1060px){
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .actions{gap:14px}
+ .tab{padding:0 14px}
+ .services .row{font-size:13px;gap:8px}
+ nav.row{gap:16px}
+ .whatsapp span{display:none}
+ .whatsapp{justify-content:center;width:42px;height:42px}
+}
+@media(max-width:830px){
+ :root{--head:68px;--gap:22px}
+ nav.row{display:none}
+ .brand strong{font-size:30px}
+ .brand svg{width:51px;height:48px}
+ .brand span{font-size:9px;letter-spacing:.15em}
+ .hero img{object-position:55% 60%}
+ .hero:after{background:linear-gradient(90deg,#190d0af2,#1a0a0899 40%,#190e090f 85%)}
+ .stamp{width:94px;height:94px;top:24px}
+ .services .row{flex-direction:column;font-size:12px;gap:5px}
+ .services .wrap{padding:13px 0}
+ .tabs{gap:7px}
+ .tab{font-size:13px;padding:0 12px;gap:6px}
+ .body{padding:13px}
+ .grid{gap:12px}
+}
+@media(max-width:700px){
+ :root{--gap:16px;--head:64px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .actions{gap:4px}
+ .brand{gap:4px}
+ .brand svg{width:46px;height:42px}
+ .brand strong{font-size:28px}
+ .brand span{font-size:8px;margin-top:3px}
+ .cartBtn{height:41px;gap:6px;padding:0 11px;font-size:13px}
+ .cartBtn svg{width:18px}
+ .whatsapp svg{width:23px;height:23px}
+ .hero .wrap{padding-block:30px}
+ .hero img{object-position:58% 60%}
+ .hero:after{background:linear-gradient(90deg,#150b07ed,#1a0c08a8 43%,#10090510 97%),linear-gradient(0deg,#16080570,transparent 50%,#16080547)}
+ .hero .eyebrow{font-size:11px;letter-spacing:.085em;gap:5px}
+ .hero .eyebrow svg{width:16px;height:16px}
+ h1{font-size:clamp(36px,10.5vw,51px);margin:17px 0 10px}
+ .fine{font-size:12px}
+ .stamp{width:76px;height:76px;top:auto;bottom:94px}
+ .ctas{gap:10px;margin-top:24px}
+ .ctas .btn{height:45px;font-size:14px;padding:0 16px;gap:8px}
+ .services .wrap{width:100%}
+ .services .row{padding-inline:7px;font-size:11.5px;line-height:1.35;text-wrap:balance;justify-content:flex-start}
+ .services svg{width:22px;height:22px}
+ .services span{max-width:99px}
+ #cortes{padding:25px 0 32px}
+ #cortes .top{align-items:stretch;flex-direction:column;gap:15px}
+ .search{width:100%;height:44px}
+ .search input{font-size:16px}
+ .tabs{margin:13px 0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+ .tab{min-height:40px;font-size:13px;padding:0 4px}
+ .tab svg{width:17px;height:17px}
+ .body{padding:12px}
+ .photo{aspect-ratio:1.28}
+ .badge{font-size:11px;left:7px;top:7px;padding:3px 6px}
+ h3{font-size:16px}
+ .cost{font-size:18px}
+ .cost small,.hint{font-size:12px}
+ .controls{margin-top:10px}
+ .add{padding:0 4px;gap:5px;font-size:13px}
+ .location{grid-template-columns:1fr}
+ #local{padding:30px 0}
+ .contact,footer{font-size:14px}
+ footer .wrap{flex-direction:column;align-items:start}
+ .mobileCart{position:fixed;z-index:8;bottom:0;left:0;width:100%;display:block;padding:10px var(--gap) calc(10px + env(safe-area-inset-bottom));background:var(--paper);box-shadow:0 -3px 18px #26140917}
+ .mobileCart .btn{width:100%;justify-content:space-between}
+ body:has(.mobileCart:not([hidden])) footer{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+ .drawerTop,.checkout{padding:12px 16px}
+ .checkout{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+ .contents{padding:0 16px 18px}
+ .line .item{gap:10px}
+ .line img{width:50px;height:50px}
+}
+@media(max-width:495px){
+ .stamp{display:none}
+ .hero img{width:114%;left:-6%;object-position:60% 60%}
+}
+@media(max-width:365px){
+ :root{--gap:12px}
+ .cartBtn svg,.line img{display:none}
+ .ctas .btn{padding:0 11px;font-size:13px}
+ .grid{gap:8px}
+ .body{padding:10px}
+ .tab{font-size:12px}
+ .brand svg{width:38px}
+}
+@media(max-height:460px){
+ dialog[open]{display:block;overflow:auto}
+ .contents{overflow:visible}
+ .drawerTop{position:sticky;top:0;padding-block:4px}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ dialog[open]{animation:enter .2s ease-out}
+ @keyframes enter{from{transform:translateX(50px);opacity:.3}}
 }
 </style>
 </head>
-<body>
-<header><div class="hwrap">
- <a class="logo" href="#"><svg viewBox="0 0 64 64" fill="none" stroke="#8e1b1b" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 12c2 8 8 11 14 11M56 12c-2 8-8 11-14 11"/><path d="M18 22c0-4 6-7 14-7s14 3 14 7l-3 18c-1 9-6 15-11 15s-10-6-11-15z"/><path d="M14 26l5 2M50 26l-5 2"/><circle cx="25" cy="33" r="1.5" fill="#8e1b1b"/><circle cx="39" cy="33" r="1.5" fill="#8e1b1b"/><path d="M26 46c3 2 9 2 12 0"/></svg><span>A Pulso · Carnicería<small></small></span></a>
- <nav><a class="on" href="#">Inicio</a><a href="#cortes" data-go="vacuno">Vacuno</a><a href="#cortes" data-go="cerdo">Cerdo</a><a href="#cortes" data-go="pollo">Pollo</a><a href="#packs">Packs</a><a href="#ofertas" data-go="ofertas">Ofertas</a></nav>
- <div class="hright">
-  <span class="loc">📍 Bernal</span><span id="st" class="status"></span>
-  <a class="ig" href="https://www.instagram.com/apulso.carniceria/" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-  <a class="pill" href="https://wa.me/5491168681176?text=Hola%20A%20Pulso%2C%20quiero%20hacer%20un%20pedido">☎ 11 6868-1176</a>
+<body id="inicio">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="bull" viewBox="0 0 76 62">
+  <path d="M38 7C27 7 26 11 20 11S7 7 3 1C1 12 10 18 19 20L12 19 3 21Q7 30 20 29L24 40 26 51Q26 60 38 60T50 51L52 40 56 29Q69 30 73 21L64 19 57 20C66 18 75 12 73 1Q67 11 56 11C50 11 49 7 38 7Z"/>
+  <path fill="var(--paper)" d="M38 12Q25 12 22 20L29 19 26 25 32 32 34 44H42L44 32 50 25 47 19 54 20Q51 12 38 12ZM23 28L30 31 29 34 25 33ZM53 28L46 31 47 34 51 33ZM30 47Q38 44 46 47L47 52Q38 58 29 52Z"/>
+  <path d="M31 48Q36 48 35 52Q31 52 31 48M45 48Q40 48 41 52Q45 52 45 48"/>
+ </symbol>
+ <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7Z M8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M3.5 17A10 10 0 1 1 7 20.6L2 22Z"/><path stroke="none" fill="currentColor" d="M8.4 6.6c.4 0 .5.1.7.5l1.1 2.5c.2.5-.6 1.2-1 1.7.9 1.8 2 2.7 3.9 3.5l1.3-1.5c.2-.2.5-.2.8-.1l2.4 1.2c.5.2.3 1.5-.2 2.1-1 1.3-2.7 1.5-5.8 0-2.9-1.4-5.5-4.8-5.5-7.2 0-1.4 1.1-2.9 2.3-2.7Z"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 15 4 10a8 8 0 0 1 16 0c0 5-8 12-8 12Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+ <symbol id="shop" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M10 21v-6h4v6M2 9l2-6h16l2 6a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 0ZM7 9l1-6m4 6V3m5 6-1-6"/></symbol>
+ <symbol id="truck" viewBox="0 0 24 24"><path d="M3 6V4h11v13H9m5-10h5l3 5v5h-1m-5 0h-2M4 17H2v-2M1 9h7m-6 3h4"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/></symbol>
+ <symbol id="pack" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5v4"/></symbol>
+ <symbol id="all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+ <symbol id="steak" viewBox="0 0 24 24"><path d="M2 13c0-4 4-9 8-9 6 0 12 4 12 8 0 3-2 4-6 4-3 0-4 2-8 2-4 0-6-2-6-5Zm0 0v3q0 7 11 4c3-2 9 1 9-6v-2"/><ellipse cx="9" cy="11" rx="3" ry="2.5"/></symbol>
+ <symbol id="pig" viewBox="0 0 24 24"><path d="M5 8q3-4 10-2l4-3v5l2 3h1v5h-3l-2 2v3h-3v-2H9v2H6v-4C2 14 3 10 5 8ZM4 11Q1 11 2 8m14 3h.5M9 9h3"/></symbol>
+ <symbol id="chicken" viewBox="0 0 24 24"><path d="M9 9a6.5 6.5 0 1 1 6 6l-3 1-4-4Zm0 5-4 3c-3-1-4 4-1 4 1 3 5 1 4-2l3-4M15 5q3 0 4 3"/></symbol>
+ <symbol id="tag" viewBox="0 0 24 24"><path d="m3 3 9 .5 10 10-8.5 8.5-10-10Z"/><circle cx="8" cy="8" r="1.4"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+ <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+ <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15m-9 4v7m4-7v7"/></symbol>
+</svg>
+<header>
+ <div class="wrap row">
+  <a class="brand" href="#inicio" aria-label="A Pulso Carnicería, inicio"><svg aria-hidden="true"><use href="#bull"/></svg><div><strong>A Pulso</strong><span>CARNICERÍA</span></div></a>
+  <nav class="row" aria-label="Principal">
+   <a href="#cortes">Cortes</a><a href="#ofertas">Ofertas</a><a href="#packs">Packs</a><a href="#local">Nuestro local</a>
+  </nav>
+  <div class="row actions">
+   <a class="row whatsapp" href="https://wa.me/5491168681176?text=Hola%20A%20Pulso%2C%20tengo%20una%20consulta" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp"><svg><use href="#wa"/></svg><span>WhatsApp</span></a>
+   <button class="cartBtn btn red" data-cart aria-haspopup="dialog"><svg><use href="#bag"/></svg>Mi pedido <span id="count" class="count">0</span></button>
+  </div>
  </div>
-</div></header>
-
-<div class="page">
+</header>
 <main>
  <section class="hero">
-  <img src="hero.jpg" alt="Cortes de carne vacuna sobre una tabla de madera">
-  <div class="hin">
-   <div class="price serif">$15.500 el kilo</div>
-   <p>19 cortes vacunos · Avellaneda 427, Bernal</p>
-   <div class="btns"><a class="bwa" href="https://wa.me/5491168681176?text=Hola%20A%20Pulso%2C%20quiero%20hacer%20un%20pedido">Pedir por WhatsApp</a><a class="bout" href="#cortes">Ver precios</a></div>
-   <div class="fine">Compra mínima 1 kg · Lomo y bife de chorizo $23.000 el kg · Vacío $21.000 el kg</div>
+  <img src="hero.jpg" width="1376" height="768" fetchpriority="high" alt="Cortes vacunos sobre la tabla de la carnicería">
+  <div class="wrap">
+   <a class="row eyebrow" style="width:fit-content" href="#local"><svg><use href="#pin"/></svg>Avellaneda 427, Bernal</a>
+   <h1>19 cortes vacunos <span class="price">$15.500 <small>el kilo</small></span></h1>
+   <p class="fine">Compra mínima de 1 kg</p>
+   <div class="row ctas">
+    <a class="btn red" href="#seleccion">Ver los 19 cortes <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    <a class="btn outline" href="#packs"><svg><use href="#pack"/></svg>Ver packs</a>
+   </div>
+   <svg class="stamp" aria-hidden="true" viewBox="0 0 120 120">
+    <defs><path id="arcTop" d="M16 60a44 44 0 0 1 88 0"/><path id="arcBottom" d="M7 60a53 53 0 0 0 106 0"/></defs>
+    <circle cx="60" cy="60" r="58"/><circle cx="60" cy="60" r="39"/>
+    <text><textPath href="#arcTop" startOffset="50%">A PULSO</textPath></text>
+    <text><textPath href="#arcBottom" startOffset="50%">CARNICERÍA</textPath></text>
+    <path fill="currentColor" stroke="none" d="m11 54 1.5 4 4.5.3-3.5 3 1.2 4.4L11 63l-3.7 2.7 1.2-4.4-3.5-3 4.5-.3Zm98 0 1.5 4 4.5.3-3.5 3 1.2 4.4L109 63l-3.7 2.7 1.2-4.4-3.5-3 4.5-.3Z"/>
+    <g stroke-width="2.2"><g id="knife" transform="rotate(-43 60 60)"><path d="M55 29h18l2 30-15 1v25a3 3 0 0 1-6 0V66l1-6Z"/><circle cx="68" cy="35" r="1"/><path d="M57 71v1m0 7v1"/></g><use href="#knife" transform="translate(120 0) scale(-1 1)"/></g>
+   </svg>
   </div>
  </section>
- <div class="feats">
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>Carne fresca todos los días</span>
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h13v10H1zM14 10h5l3 3v3h-8"/><circle cx="5" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Envío hasta 2 km</span>
-  <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Pagás como quieras</span>
+ <div class="services">
+  <div class="wrap">
+   <a class="row" href="#local"><svg><use href="#shop"/></svg><span>Retiro en el local</span></a>
+   <a class="row" href="#local"><svg><use href="#truck"/></svg><span>Envíos hasta 2 km</span></a>
+   <a class="row" href="#local"><svg><use href="#clock"/></svg><span id="hours">Ver horarios</span></a>
+  </div>
  </div>
-
- <h2 id="cortes">Elegí tus cortes</h2>
- <div class="tabs" id="tabs"></div>
- <div class="grid" id="grid"></div>
- <p class="mut">Precios por kilo. Compra mínima 1 kg. Pueden cambiar sin aviso.</p>
-
- <h2 id="packs">Ofertas y packs</h2>
- <div class="packs" id="packlist"></div>
- <p class="mut">Pueden cambiar sin aviso.</p>
-
- <section class="steps">
-  <h3>Pedís por WhatsApp en 3 pasos</h3>
-  <div class="st"><i>1</i><div><b>Elegís</b><span>Agregá tus cortes y cantidades.</span></div></div>
-  <div class="st"><i>2</i><div><b>Confirmamos</b><span>Te respondemos por WhatsApp con el total.</span></div></div>
-  <div class="st"><i>3</i><div><b>Recibís</b><span>Te lo llevamos (hasta 2 km, consultá costo) o lo retirás en el local.</span></div></div>
+ <section id="cortes" class="wrap">
+  <div class="row top">
+   <h2>Nuestros cortes</h2>
+   <label class="row search">
+    <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    <input type="search" id="search" placeholder="Buscar un corte o pack" aria-label="Buscar en todo el catálogo" autocomplete="off">
+   </label>
+  </div>
+  <div class="row tabs" id="tabs" role="group" aria-label="Categorías"></div>
+  <div class="sr" role="status" id="announce"></div>
+  <div id="grid" class="grid"></div>
+  <div id="emptySearch" hidden><h3>No encontramos ese corte</h3><p>Probá con otro nombre o consultanos por WhatsApp.</p><button class="btn red" id="reset">Ver todo</button></div>
+  <noscript>Para armar el pedido, activá JavaScript o escribinos al <a href="https://wa.me/5491168681176">11 6868-1176</a>.</noscript>
+  <p class="legal">Mínimo de 1 kg por corte. Podés sumar de a medio kilo. Los packs se venden por unidad. Precios sujetos a cambios y disponibilidad.</p>
  </section>
-
- <section class="flyer"><h2>Nuestro flyer, para compartir</h2><img src="flyer.jpg" loading="lazy" alt="Flyer de A Pulso"></section>
+ <section id="local">
+  <div class="wrap location">
+   <div class="contact">
+    <h2>Nuestro local</h2>
+    <p class="row"><svg><use href="#pin"/></svg><strong>Avellaneda 427, Bernal</strong></p>
+    <p class="row"><svg><use href="#clock"/></svg><span>Lunes a sábado de 9 a 13:30 y de 17 a 21 h<br>Domingos de 9 a 13:30 h</span></p>
+    <p class="row"><svg><use href="#truck"/></svg>Envíos hasta 2 km. Consultá el costo por WhatsApp.</p>
+    <a class="row" href="https://wa.me/5491168681176" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp · 11 6868-1176</a>
+    <a class="row" href="https://www.instagram.com/apulso.carniceria/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg>@apulso.carniceria</a>
+   </div>
+   <div class="map">
+    <iframe loading="lazy" title="Ubicación de la carnicería en Bernal" src="https://maps.google.com/maps?q=Avellaneda%20427%2C%20Bernal%2C%20Buenos%20Aires&amp;z=15&amp;output=embed"></iframe>
+    <a class="btn red" href="https://www.google.com/maps/dir/?api=1&amp;destination=Avellaneda%20427%2C%20Bernal%2C%20Buenos%20Aires" target="_blank" rel="noopener">Cómo llegar ↗</a>
+   </div>
+  </div>
+ </section>
 </main>
-
-<aside>
- <div class="cart" id="cart">
-  <div class="ch">🛒 Tu pedido <em id="count">0</em></div>
-  <div class="items" id="items"></div>
-  <div class="tot">
-   <div><span>Subtotal</span><span id="sub">$0</span></div>
-   <div class="big"><span>Total</span><span id="total">$0</span></div>
-   <div class="mut" id="note" style="display:none">+ cortes a consultar</div>
-  </div>
-  <a class="send" id="send" target="_blank" rel="noopener" aria-disabled="true" href="#">Enviar pedido por WhatsApp</a>
+<footer>
+ <div class="wrap">
+  <a href="#inicio"><b>A Pulso · Carnicería</b> ↑</a>
+  <a class="row" href="https://whatsapp.com/channel/0029VbERc7A545urlz534O2s" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Canal de ofertas de WhatsApp ↗</a>
+  <button class="row share" id="share"><svg viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M4 12v9h16v-9"/></svg>Compartir catálogo</button>
  </div>
- <div class="info">
-  <p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Avellaneda 427, Bernal</p>
-  <p><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Lun a sáb 9 a 13:30 · 17 a 21 · Dom 9 a 13:30</p>
-  <p>☎ WhatsApp:&nbsp;<b><a href="https://wa.me/5491168681176">11 6868-1176</a></b></p>
-  <p>📷 Instagram:&nbsp;<a href="https://www.instagram.com/apulso.carniceria/">@apulso.carniceria</a></p>
-  <div class="map"><iframe loading="lazy" title="Mapa" src="https://maps.google.com/maps?q=Avellaneda%20427%2C%20Bernal%2C%20Buenos%20Aires&z=15&output=embed"></iframe><a href="https://www.google.com/maps/dir/?api=1&destination=Avellaneda%20427%2C%20Bernal%2C%20Buenos%20Aires" target="_blank" rel="noopener">Ver en el mapa ↗</a></div>
- </div>
-</aside>
+</footer>
+<div class="mobileCart" hidden>
+ <button data-cart class="btn red" aria-haspopup="dialog"><span class="row"><svg><use href="#bag"/></svg>Ver mi pedido</span><span id="mobileTotal"></span></button>
 </div>
-<footer>A Pulso · Carnicería en Bernal · Precios por kilo salvo packs, pueden cambiar sin aviso.</footer>
-<a class="mbar" href="#cart" id="mbar"><span>🛒 Ver pedido (<span id="mcount">0</span>)</span><span id="mtotal">$0</span></a>
-
+<dialog id="order" aria-labelledby="orderTitle">
+ <div class="drawerTop row top">
+  <h2 id="orderTitle">Mi pedido</h2>
+  <button class="icon" data-close aria-label="Cerrar pedido" autofocus><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="contents">
+  <div id="blank">
+   <svg><use href="#bag"/></svg>
+   <h3>Tu pedido está vacío</h3>
+   <p>Elegí un corte o un pack para empezar.</p>
+   <a class="btn red" href="#cortes" data-close>Ver cortes</a>
+  </div>
+  <div id="items"></div>
+  <div id="extras" hidden>
+   <h3>¿Cómo lo querés recibir?</h3>
+   <div class="delivery">
+    <button class="btn" data-method="retirar" aria-pressed="true"><svg><use href="#shop"/></svg>Retiro</button>
+    <button class="btn" data-method="enviar" aria-pressed="false"><svg><use href="#truck"/></svg>Envío</button>
+   </div>
+   <p class="hint" id="methodInfo">Retirá en Avellaneda 427, Bernal.</p>
+   <label for="notes">Indicaciones <span>(opcional)</span></label>
+   <textarea id="notes" maxlength="300" rows="2" placeholder="Por ejemplo, el asado en tiras finas"></textarea>
+  </div>
+ </div>
+ <div class="checkout" hidden>
+  <div class="row top" aria-live="polite"><b>Total estimado</b><strong id="total"></strong></div>
+  <p class="hint" id="confirmation">Confirmamos disponibilidad y peso final por WhatsApp.</p>
+  <a id="send" class="btn" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir por WhatsApp</a>
+ </div>
+</dialog>
 <script>
 const V=15500;
 const slug=n=>n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/é/g,"e").replace(/ de cerdo$/,"").replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"");
@@ -196,41 +409,240 @@ const P=[
 {n:"Pollo entero",c:"pollo",p:4000,o:1},{n:"Pata y muslo",c:"pollo",p:4200,o:1},{n:"Milanesa de pollo",c:"pollo",p:10000,o:1}
 ].map(x=>({...x,img:"c-"+(x.img||slug(x.n))}));
 const K=[{n:"Osobuco · Pack 2 kg",p:16000,img:"osobuco",d:"Ideal para guiso o puchero",t:"Pack"},{n:"Falda · Pack 2 kg",p:18000,img:"falda",d:"Para el puchero o la olla",t:"Pack"},{n:"Picada especial · Pack 2 kg",p:20000,img:"picada",d:"Para hamburguesas, salsas y empanadas",t:"Mejor oferta"},{n:"Milanesa de pollo · Pack 2 kg",p:16000,img:"milanesa-de-pollo",d:"Lista para freír u hornear",t:"Pack"},{n:"Pata y muslo · Pack 3 kg",p:11000,img:"pata-y-muslo",d:"Para la parrilla o el horno",t:"Pack"}].map(x=>({...x,img:"c-"+x.img}));
-const T=[["todos","Todos"],["vacuno","Vacuno"],["cerdo","Cerdo"],["pollo","Pollo"],["ofertas","Ofertas"]];
-const $=s=>document.querySelector(s),fmt=n=>"$"+Math.round(n).toLocaleString("es-AR");
-const kg=q=>(q%1?q.toString().replace(".",","):q)+" kg";
-let tab="todos",sel={},cart=JSON.parse(localStorage.getItem("apulso_cart")||"{}");
-function tabs(){$("#tabs").innerHTML=T.map(([k,l])=>`<button class="tab ${k==tab?"on":""}" data-t="${k}">${l}</button>`).join("")}
-function grid(){
- const L=P.filter(x=>tab=="todos"||(tab=="ofertas"?x.o:x.c==tab));
- $("#grid").innerHTML=L.map(x=>{const q=sel[x.n]??1;return `<div class="prod"><img src="${x.img}.jpg" loading="lazy" alt="${x.n}"><div class="pb">${x.t?`<span class="tag">${x.t}</span>`:""}<b>${x.n}</b><span class="pp">${x.p?fmt(x.p)+" <small>el kg</small>":"Consultá precio"}</span><div class="ctl"><div class="step"><button data-m="${x.n}">−</button><span>${kg(q)}</span><button data-p="${x.n}">+</button></div><button class="add" data-a="${x.n}" aria-label="Agregar ${x.n}">🛒</button></div></div></div>`}).join("");
-}
-function packs(){$("#packlist").innerHTML=K.map(x=>`<div class="pack"><img src="${x.img}.jpg" loading="lazy" alt=""><div class="info"><span class="tag">${x.t}</span><b style="display:block;margin-top:4px">${x.n}</b><span class="mut">${x.d}</span></div><div class="pr"><b>${fmt(x.p)}</b><button data-k="${x.n}">Agregar</button></div></div>`).join("")}
-const find=n=>P.find(x=>x.n==n)||K.find(x=>x.n==n);
-function render(){
- localStorage.setItem("apulso_cart",JSON.stringify(cart));
- const e=Object.entries(cart);let sub=0,cons=0,cnt=0;
- $("#items").innerHTML=e.length?e.map(([n,q])=>{const x=find(n);const pack=K.includes(x);const pr=x.p?x.p*q:0;sub+=pr;if(!x.p)cons=1;cnt++;
-  return `<div class="it"><img src="${x.img}.jpg" alt=""><div class="m"><b>${n}</b><span class="mut">${pack?q+" u.":kg(q)}</span><div class="step"><button data-cm="${n}">−</button><span>${pack?q:kg(q)}</span><button data-cp="${n}">+</button></div></div><div class="r">${x.p?fmt(pr):"A consultar"}<button data-d="${n}" aria-label="Quitar">🗑</button></div></div>`}).join(""):`<div class="empty">Todavía no agregaste nada.<br>Tocá 🛒 en un corte.</div>`;
- $("#count").textContent=$("#mcount").textContent=cnt;$("#sub").textContent=$("#total").textContent=$("#mtotal").textContent=fmt(sub);
- $("#note").style.display=cons?"block":"none";
- const msg="Hola A Pulso! Quiero hacer este pedido:\n"+e.map(([n,q])=>{const x=find(n);const pack=K.includes(x);return "• "+n+" — "+(pack?q+" u.":kg(q))+(x.p?" ("+fmt(x.p*q)+")":" (consultar precio)")}).join("\n")+"\nTotal aprox: "+fmt(sub)+(cons?" + cortes a consultar":"")+"\n¿Me confirman? Gracias!";
- const s=$("#send");s.href="https://wa.me/5491168681176?text="+encodeURIComponent(msg);s.setAttribute("aria-disabled",e.length?"false":"true");
-}
-function flash(b){b.classList.add("ok");b.textContent="✓";setTimeout(()=>{b.classList.remove("ok");b.textContent=b.dataset.k?"Agregar":"🛒"},900)}
-document.addEventListener("click",ev=>{const b=ev.target.closest("button,a[data-go]");if(!b)return;const d=b.dataset;
- if(d.t){tab=d.t;tabs();grid()}
- if(d.go){tab=d.go;tabs();grid()}
- if(d.p){sel[d.p]=(sel[d.p]??1)+.5;grid()}
- if(d.m){sel[d.m]=Math.max(1,(sel[d.m]??1)-.5);grid()}
- if(d.a){cart[d.a]=(cart[d.a]||0)+(sel[d.a]??1);render();flash(b)}
- if(d.k){cart[d.k]=(cart[d.k]||0)+1;render();flash(b)}
- if(d.cp){const pk=K.includes(find(d.cp));cart[d.cp]+=pk?1:.5;render()}
- if(d.cm){const pk=K.includes(find(d.cm));const mn=1;cart[d.cm]-=pk?1:.5;if(cart[d.cm]<mn)delete cart[d.cm];render()}
- if(d.d){delete cart[d.d];render()}
+
+// Conservamos los nombres del catálogo como claves de los pedidos ya guardados.
+const $ = selector => document.querySelector(selector);
+const icon = name => '<svg aria-hidden="true"><use href="#'+name+'"/></svg>';
+const money = n => '$'+Math.round(n).toLocaleString('es-AR');
+const kg = n => n.toLocaleString('es-AR')+' kg';
+const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+const featured = ['Asado','Roast beef','Aguja','Peceto'];
+const sorted = [...featured.map(n=>P.find(x=>x.n===n)),...P.filter(x=>!featured.includes(x.n))];
+const packs = K.map(pack=>{
+  const [title, weight] = pack.n.split(' · Pack ');
+  const single = P.find(x=>x.n===title);
+  const size = parseInt(weight,10);
+  return {...pack,title,size,single,saving:single ? size*single.p-pack.p : 0};
 });
-function status(){const t=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Argentina/Buenos_Aires"}));const m=t.getHours()*60+t.getMinutes();const o=(m>=540&&m<810)||(t.getDay()!==0&&m>=1020&&m<1260);const s=$("#st");s.className="status "+(o?"open":"closed");s.textContent=o?"Abierto ahora":"Cerrado ahora"}
-tabs();grid();packs();render();status();setInterval(status,60000);
+const products = [...sorted,...packs];
+const byName = new Map(products.map(x=>[x.n,x]));
+const categories = [
+ ['cortes','Todos','all'], ['vacuno','Vacuno','steak'], ['cerdo','Cerdo','pig'],
+ ['pollo','Pollo','chicken'], ['ofertas','Ofertas','tag'], ['packs','Packs','pack']
+];
+const cover = new Set(['c-asado','c-roast-beef','c-aguja','c-peceto','c-colita-de-cuadril','c-bola-de-lomo','c-lomo','c-vacio']);
+const cartKey = 'apulso_cart';
+let current='cortes', delivery=false;
+function restore(){
+  try{
+    const saved=JSON.parse(localStorage.getItem(cartKey));
+    return Object.fromEntries(Object.entries(saved).filter(([name,q])=>{
+      const x=byName.get(name);
+      return x && q>=1 && Number.isFinite(q) && Number.isSafeInteger(q*(x.size?1:2));
+    }));
+  } catch { return {}; }
+}
+let cart=restore();
+function amount(x,q){
+  return x.size ? q+(q===1?' pack':' packs') : kg(q);
+}
+function controls(x){
+  const q=cart[x.n], id=products.indexOf(x);
+  if(!q) return `<button class="btn add" data-inc="${id}" aria-label="Agregar ${x.n}"><svg><use href="#plus"/></svg>Agregar ${x.size?'pack':'1 kg'}</button>`;
+  const remove=q===1;
+  const inc=x.size?'1 pack':'½ kg';
+  return `<div class="step">
+   <button data-dec="${id}" aria-label="${remove?'Quitar':'Restar '+inc+' de'} ${x.n}">${icon(remove?'trash':'minus')}</button>
+   <span>${amount(x,q)}</span>
+   <button data-inc="${id}" aria-label="Sumar ${inc} de ${x.n}">${icon('plus')}</button>
+  </div>`;
+}
+function card(x){
+  const id=products.indexOf(x);
+  const label=x.size?'Pack '+kg(x.size):x.o?'Oferta':'';
+  return `<article class="card">
+   <div class="photo">
+    <img class="${cover.has(x.img)?'':'fit'}" src="${x.img}.jpg" loading="lazy" width="500" height="500" alt="">
+    ${label?'<span class="badge">'+label+'</span>':''}
+   </div>
+   <div class="body">
+    <h3>${x.title||x.n}</h3>
+    ${x.size?'<p class="hint">'+(x.saving?'Ahorrás '+money(x.saving)+' frente al precio por kilo':x.d)+'</p>':''}
+    <div class="cost">${money(x.p)} <small>/ ${x.size?'pack':'kg'}</small></div>
+    <div class="controls" data-id="${id}">${controls(x)}</div>
+   </div>
+  </article>`;
+}
+function catalog(){
+  const query=plain($('#search').value).replace(/\bmila(s)?\b/g,'milanesa').replace(/\broastbeef\b/g,'roast beef');
+  const list=products.filter(x=>{
+    if(query) return query.split(/\s+/).every(word=>plain(x.n+' '+(x.c||x.single?.c||'vacuno')).includes(word));
+    if(current==='packs') return x.size;
+    if(current==='ofertas') return x.o || x.size;
+    if(current==='seleccion') return x.c==='vacuno' && x.p===V;
+    return current==='cortes' || x.c===current;
+  });
+  document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===current));
+  $('#selection').hidden=current!=='seleccion';
+  $('#grid').innerHTML=list.map(card).join('');
+  $('#emptySearch').hidden=list.length>0;
+  $('#announce').textContent=list.length+' productos';
+}
+$('#tabs').innerHTML=categories.map(([key,label,glyph])=>
+  `<button class="tab" data-filter="${key}">${icon(glyph)}${label}</button>`
+).join('')+'<button id="selection" class="tab" style="background:var(--red);color:white" aria-label="Quitar filtro de precio" data-filter="cortes" hidden>'+money(V)+' / kg '+icon('close')+'</button>';
+function filter(key){
+  current=key;
+  $('#search').value='';
+  catalog();
+}
+function go(hash){
+  const key=hash.slice(1);
+  if(key==='seleccion'||categories.some(([id])=>id===key)){
+    filter(key);
+    $('#cortes').scrollIntoView();
+  }else if(key==='inicio'||key==='local'){
+    document.getElementById(key).scrollIntoView();
+  }
+}
+window.addEventListener('hashchange',()=>go(location.hash));
+$('#search').addEventListener('input',()=>{
+  current='cortes';
+  if(location.hash && location.hash!=='#cortes') history.replaceState(null,'','#cortes');
+  catalog();
+});
+$('#reset').onclick=()=>filter('cortes');
+
+// Solo ofrecer el reemplazo cuando se conserva el peso y el mínimo de venta.
+function deal(x,q){
+  const pack=packs.find(k=>k.single===x && k.saving>0);
+  if(!pack || q<pack.size) return '';
+  let units=Math.floor(q/pack.size);
+  if(q-units*pack.size===.5) units--;
+  if(units<1) return '';
+  const left=q-units*pack.size;
+  const change=amount(pack,units)+' de '+kg(pack.size)+(left?' y '+kg(left)+' sueltos':'');
+  return `<button class="deal" data-swap="${products.indexOf(pack)}" data-units="${units}">Cambiar a ${change} y ahorrar ${money(pack.saving*units)} →</button>`;
+}
+function line([name,q]){
+  const x=byName.get(name), id=products.indexOf(x);
+  return `<div class="line">
+   <div class="row item">
+    <img src="${x.img}.jpg" alt="">
+    <div class="details"><b>${name}</b>${controls(x)}</div>
+    <div class="end"><b>${money(x.p*q)}</b>${q>1?'<button class="icon" data-remove="'+id+'" aria-label="Quitar '+name+'">'+icon('trash')+'</button>':''}</div>
+   </div>
+   ${deal(x,q)}
+  </div>`;
+}
+const total=()=>Object.entries(cart).reduce((sum,[name,q])=>sum+byName.get(name).p*q,0);
+function message(){
+  const send=$('#send');
+  if(!Object.keys(cart).length){send.removeAttribute('href');$('#notes').value='';return;}
+  const notes=$('#notes').value.trim();
+  const lines=Object.entries(cart).map(([name,q])=>{
+    const x=byName.get(name);
+    return '• '+name+' — '+amount(x,q)+' ('+money(x.p*q)+')';
+  });
+  const msg=['¡Hola, A Pulso! Quiero hacer este pedido',...lines,
+    'Total estimado '+money(total())+(delivery?' sin envío':''),
+    delivery?'Quisiera envío. ¿Me confirman la zona y el costo?':'Retiro en Avellaneda 427, Bernal.',
+    notes?'Indicaciones: '+notes:'','¿Me confirman disponibilidad y total? ¡Gracias!'].filter(Boolean).join('\n');
+  send.href='https://wa.me/5491168681176?text='+encodeURIComponent(msg);
+}
+function render(){
+  const entries=Object.entries(cart);
+  const empty=!entries.length;
+  $('#items').innerHTML=entries.map(line).join('');
+  $('#blank').hidden=!empty;
+  $('#extras').hidden=$('.checkout').hidden=$('.mobileCart').hidden=empty;
+  $('#count').textContent=entries.length;
+  $('#mobileTotal').textContent=$('#total').textContent=money(total());
+  document.querySelectorAll('.controls').forEach(el=>{
+    const x=products[el.dataset.id], value=String(cart[x.n]||0);
+    if(el.dataset.quantity!==value){
+      el.innerHTML=controls(x);
+      el.dataset.quantity=value;
+    }
+  });
+  message();
+}
+$('#notes').oninput=message;
+const dialog=$('#order');
+dialog.addEventListener('click',e=>{if(e.target===dialog && e.clientX<dialog.getBoundingClientRect().left) dialog.close()});
+document.addEventListener('click',event=>{
+  const button=event.target.closest('button,a');
+  if(!button) return;
+  const d=button.dataset;
+  if('close' in d) dialog.close();
+  if(button.matches('a[href^="#"]')){
+    event.preventDefault();
+    if(location.hash!==button.hash) history.pushState(null,'',button.hash);
+    go(button.hash);
+  }
+  if(d.filter){
+    filter(d.filter);
+    history.replaceState(null,'','#'+d.filter);
+    if($('#cortes').getBoundingClientRect().top<0) $('#cortes').scrollIntoView();
+  }
+  if('cart' in d){
+    dialog.showModal();
+    $('.contents').scrollTop=0;
+  }
+  if(d.method){
+    delivery=d.method==='enviar';
+    document.querySelectorAll('[data-method]').forEach(el=>el.setAttribute('aria-pressed',el===button));
+    $('#methodInfo').textContent=delivery?'Hasta 2 km. Coordiná la dirección y el costo por WhatsApp.':'Retirá en Avellaneda 427, Bernal.';
+    $('#confirmation').textContent=delivery?'Envío no incluido. Confirmamos el importe por WhatsApp.':'Confirmamos disponibilidad y peso final por WhatsApp.';
+    message();
+  }
+  const action=['inc','dec','remove','swap'].find(key=>key in d);
+  if(!action) return;
+  const id=d[action], x=products[id], name=x.n, step=x.size?1:.5;
+  if(action==='swap'){
+    const units=Number(d.units), single=x.single.n;
+    cart[single]-=units*x.size;
+    if(!cart[single]) delete cart[single];
+    cart[name]=(cart[name]||0)+units;
+  }else if(action==='inc'){
+    cart[name]=cart[name]?cart[name]+step:1;
+  }else if(action==='remove'||cart[name]===1){
+    delete cart[name];
+  }else{
+    cart[name]-=step;
+  }
+  try{localStorage.setItem(cartKey,JSON.stringify(cart))}catch{}
+  const keyboard=event.detail===0;
+  render();
+  $('#announce').textContent=name+(cart[name]?' en tu pedido, '+amount(x,cart[name]):' eliminado')+'. Total estimado '+money(total());
+  if(keyboard){
+    const region=dialog.open?dialog:$('#grid');
+    const target=region.querySelector('[data-'+action+'="'+id+'"]')||region.querySelector('[data-inc="'+id+'"]')||region.querySelector('[data-close]');
+    target?.focus({preventScroll:true});
+  }
+});
+$('#share').onclick=async()=>{
+  const url='https://apulso.pages.dev/';
+  const text='Carnicería A Pulso · Avellaneda 427, Bernal. Mirá los cortes, precios y packs.';
+  if(navigator.share){
+    try{await navigator.share({title:'A Pulso',text,url});return}
+    catch(error){if(error.name==='AbortError') return}
+  }
+  window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank','noopener');
+};
+function hours(){
+  const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Argentina/Buenos_Aires',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+  const t=Object.fromEntries(parts.map(p=>[p.type,p.value]));
+  const m=Number(t.hour)*60+Number(t.minute);
+  const afternoon=t.weekday!=='Sun';
+  $('#hours').textContent=m<540?'Abrimos a las 9 h':m<810?'Abierto hasta las 13:30 h':
+    afternoon && m<1020?'Abrimos a las 17 h':afternoon && m<1260?'Abierto hasta las 21 h':'Mañana abrimos a las 9 h';
+}
+catalog();
+render();
+if(location.hash) go(location.hash);
+hours();
+setInterval(hours,60000);
 </script>
 </body>
 </html>
