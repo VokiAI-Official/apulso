@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>A Pulso | Carnicería en Bernal · Pedidos por WhatsApp</title>
-<meta name="description" content="Elegí entre 19 cortes vacunos a $15.500 el kilo, cerdo, pollo y packs. Pedí por WhatsApp, retirá en Avellaneda 427, Bernal, o consultá por envío hasta 2 km.">
+<meta name="description" content="Consultá los precios por kilo de carne vacuna, cerdo y pollo, y las ofertas por pack. Pedí por WhatsApp, retirá en Avellaneda 427, Bernal, o consultá por envío hasta 2 km.">
 <meta name="theme-color" content="#faf8f3">
 <link rel="canonical" href="https://apulso.pages.dev/">
 <meta property="og:title" content="A Pulso · Carnicería en Bernal">
@@ -25,7 +25,7 @@ body{margin:0;font:normal 15px/1.5 Inter,Arial,sans-serif;color:var(--ink);backg
 html{scroll-padding-top:calc(var(--head) + 14px)}
 body:has(.mobileCart:not([hidden])){scroll-padding-bottom:85px}
 h1,h2,h3,p{margin:0}
-h1,h2,.brand strong,.price{font:800 1em/1 var(--display);text-transform:uppercase}
+h1,h2,.brand strong{font:800 1em/1 var(--display);text-transform:uppercase}
 h2{font-size:clamp(36px,3.5vw,48px);letter-spacing:-.02em}
 button,a,input,textarea{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 button,a{cursor:pointer;text-decoration:none}
@@ -64,8 +64,7 @@ nav a:hover,.contact a:hover,.share:hover{color:var(--red);text-decoration:under
 .hero .eyebrow{color:#ffebc7}
 .hero .eyebrow svg{width:18px;height:18px}
 h1{margin:17px 0 10px;font-size:clamp(44px,5.15vw,74px);letter-spacing:-.022em;line-height:.98}
-.price{display:flex;align-items:baseline;gap:.13em;font-size:1.52em;letter-spacing:-.035em;color:#ffdf9e}
-.price small{font-size:.39em;letter-spacing:-.01em}
+.accent{display:block;font-size:1.19em;letter-spacing:-.025em;color:#ffdf9e}
 .fine{color:#f7ede3;font-size:14px}
 .ctas{margin-top:25px;gap:14px}
 .ctas .btn{height:49px;font-size:15px;padding:0 23px}
@@ -303,10 +302,10 @@ textarea{display:block;width:100%;font-size:16px;border-radius:8px;border:1px so
   <img src="hero.jpg" width="1376" height="768" fetchpriority="high" alt="Cortes vacunos sobre la tabla de la carnicería">
   <div class="wrap">
    <a class="row eyebrow" style="width:fit-content" href="#local"><svg><use href="#pin"/></svg>Avellaneda 427, Bernal</a>
-   <h1>19 cortes vacunos <span class="price">$15.500 <small>el kilo</small></span></h1>
-   <p class="fine">Compra mínima de 1 kg</p>
+   <h1>Armá tu pedido <span class="accent">por WhatsApp</span></h1>
+   <p class="fine">Vacuno, cerdo y pollo · Mínimo de 1 kg por corte</p>
    <div class="row ctas">
-    <a class="btn red" href="#seleccion">Ver los 19 cortes <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+    <a class="btn red" href="#cortes">Ver precios <svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
     <a class="btn outline" href="#packs"><svg><use href="#pack"/></svg>Ver packs</a>
    </div>
    <svg class="stamp" aria-hidden="true" viewBox="0 0 120 120">
@@ -399,15 +398,41 @@ textarea{display:block;width:100%;font-size:16px;border-radius:8px;border:1px so
  </div>
 </dialog>
 <script>
-const V=15500;
 const slug=n=>n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/é/g,"e").replace(/ de cerdo$/,"").replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"");
-const P=[
-...["Nalga","Tapa de nalga","Cuadril","Colita de cuadril","Peceto","Bola de lomo","Cuadrada","Palomita","Tortuguita","Roast beef","Aguja","Paleta","Marucha","Carnaza","Asado","Tapa de asado","Matambre","Entraña","Bife ancho"].map(n=>({n,c:"vacuno",p:V})),
-{n:"Lomo",c:"vacuno",p:23000},{n:"Bife de chorizo",c:"vacuno",p:23000},{n:"Vacío",c:"vacuno",p:21000},
-{n:"Milanesa de carne",c:"vacuno",p:10000,o:1},{n:"Falda",c:"vacuno",p:10000,o:1},{n:"Picada especial",c:"vacuno",p:12000,o:1,t:"Mejor oferta",img:"picada"},{n:"Chinchulín",c:"vacuno",p:6000,o:1},{n:"Riñón",c:"vacuno",p:7000,o:1},
-{n:"Bondiola",c:"cerdo",p:8500,o:1},{n:"Carré de cerdo",c:"cerdo",p:8500,o:1},{n:"Pechito de cerdo",c:"cerdo",p:8500,o:1},
-{n:"Pollo entero",c:"pollo",p:4000,o:1},{n:"Pata y muslo",c:"pollo",p:4200,o:1},{n:"Milanesa de pollo",c:"pollo",p:10000,o:1}
-].map(x=>({...x,img:"c-"+(x.img||slug(x.n))}));
+// Precios por kilo.
+const vacuno = {
+  "Nalga": 25000,
+  "Tapa de nalga": 19000,
+  "Cuadril": 23000,
+  "Colita de cuadril": 21000,
+  "Peceto": 25000,
+  "Bola de lomo": 22000,
+  "Cuadrada": 22000,
+  "Palomita": 17500,
+  "Tortuguita": 17500,
+  "Roast beef": 17500,
+  "Aguja": 12000,
+  "Paleta": 17500,
+  "Asado": 19000,
+  "Tapa de asado": 18000,
+  "Matambre": 20000,
+  "Entraña": 25000,
+  "Bife ancho": 19000,
+  "Lomo": 25000,
+  "Bife de chorizo": 25000,
+  "Vacío": 22000,
+  "Milanesa de carne": 12000,
+  "Falda": 10000,
+  "Picada especial": 15000,
+  "Chinchulín": 7000,
+  "Riñón": 8500
+};
+const cerdo = {"Bondiola": 10000, "Carré de cerdo": 8500, "Pechito de cerdo": 8500};
+const pollo = {"Pollo entero": 4000, "Pata y muslo": 4500, "Milanesa de pollo": 11000};
+const P=Object.entries({vacuno,cerdo,pollo}).flatMap(([c,precios])=>
+  Object.entries(precios).map(([n,p])=>({n,c,p,img:'c-'+(n==='Picada especial'?'picada':slug(n))}))
+);
+// Precios totales por pack.
 const K=[{n:"Osobuco · Pack 2 kg",p:16000,img:"osobuco",d:"Ideal para guiso o puchero",t:"Pack"},{n:"Falda · Pack 2 kg",p:18000,img:"falda",d:"Para el puchero o la olla",t:"Pack"},{n:"Picada especial · Pack 2 kg",p:20000,img:"picada",d:"Para hamburguesas, salsas y empanadas",t:"Mejor oferta"},{n:"Milanesa de pollo · Pack 2 kg",p:16000,img:"milanesa-de-pollo",d:"Lista para freír u hornear",t:"Pack"},{n:"Pata y muslo · Pack 3 kg",p:11000,img:"pata-y-muslo",d:"Para la parrilla o el horno",t:"Pack"}].map(x=>({...x,img:"c-"+x.img}));
 
 // Conservamos los nombres del catálogo como claves de los pedidos ya guardados.
@@ -422,7 +447,7 @@ const packs = K.map(pack=>{
   const [title, weight] = pack.n.split(' · Pack ');
   const single = P.find(x=>x.n===title);
   const size = parseInt(weight,10);
-  return {...pack,title,size,single,saving:single ? size*single.p-pack.p : 0};
+  return {...pack,title,size,single,saving:single?.p ? Math.max(0,size*single.p-pack.p) : 0};
 });
 const products = [...sorted,...packs];
 const byName = new Map(products.map(x=>[x.n,x]));
@@ -459,7 +484,7 @@ function controls(x){
 }
 function card(x){
   const id=products.indexOf(x);
-  const label=x.size?'Pack '+kg(x.size):x.o?'Oferta':'';
+  const label=x.size?'Pack '+kg(x.size):'';
   return `<article class="card">
    <div class="photo">
     <img class="${cover.has(x.img)?'':'fit'}" src="${x.img}.jpg" loading="lazy" width="500" height="500" alt="">
@@ -478,27 +503,25 @@ function catalog(){
   const list=products.filter(x=>{
     if(query) return query.split(/\s+/).every(word=>plain(x.n+' '+(x.c||x.single?.c||'vacuno')).includes(word));
     if(current==='packs') return x.size;
-    if(current==='ofertas') return x.o || x.size;
-    if(current==='seleccion') return x.c==='vacuno' && x.p===V;
+    if(current==='ofertas') return x.saving>0;
     return current==='cortes' || x.c===current;
   });
   document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.filter===current));
-  $('#selection').hidden=current!=='seleccion';
   $('#grid').innerHTML=list.map(card).join('');
   $('#emptySearch').hidden=list.length>0;
   $('#announce').textContent=list.length+' productos';
 }
 $('#tabs').innerHTML=categories.map(([key,label,glyph])=>
   `<button class="tab" data-filter="${key}">${icon(glyph)}${label}</button>`
-).join('')+'<button id="selection" class="tab" style="background:var(--red);color:white" aria-label="Quitar filtro de precio" data-filter="cortes" hidden>'+money(V)+' / kg '+icon('close')+'</button>';
+).join('');
 function filter(key){
   current=key;
   $('#search').value='';
   catalog();
 }
 function go(hash){
-  const key=hash.slice(1);
-  if(key==='seleccion'||categories.some(([id])=>id===key)){
+  const key=hash==='#seleccion'?'vacuno':hash.slice(1);
+  if(categories.some(([id])=>id===key)){
     filter(key);
     $('#cortes').scrollIntoView();
   }else if(key==='inicio'||key==='local'){
